@@ -1,0 +1,54 @@
+// Generated file, DON'T EDIT IT
+package "liu/csvtable"
+
+// Values
+pub fn column_index(Table, String) -> Int32?
+
+pub fn column_stats(Table, String) -> ColumnStats?
+
+pub fn column_values(Table, String) -> Array[String]?
+
+pub fn compare_cells(String, String) -> Int32
+
+pub fn contains(String, String) -> Bool
+
+pub fn dedupe(Table) -> Table
+
+pub fn escape_field(String) -> String
+
+pub fn filter_contains(Table, String, String) -> Table?
+
+pub fn parse(String) -> Result[Table, String]
+
+pub fn parse_double(String) -> Double?
+
+pub fn select_columns(Table, Array[String]) -> Table?
+
+pub fn sort_by_column(Table, String, Bool) -> Table?
+
+pub fn to_csv(Table) -> String
+
+pub fn to_markdown(Table) -> String
+
+pub fn trim(String) -> String
+
+// Errors
+
+// Types and methods
+pub(all) struct ColumnStats {
+  count : Int32
+  skipped : Int32
+  sum : Double
+  average : Double
+  min : Double
+  max : Double
+}
+
+pub(all) struct Table {
+  headers : Array[String]
+  rows : Array[Array[String]]
+}
+
+// Type aliases
+
+// Traits
