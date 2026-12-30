@@ -1,0 +1,5 @@
+import {
+  "liu/csvtable",
+}
+
+pkgtype(kind: "executable")
